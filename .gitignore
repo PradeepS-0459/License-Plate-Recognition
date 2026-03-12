@@ -1,0 +1,26 @@
+# Large video files
+*.mp4
+
+# Large zip files
+move2move.zip
+
+# Folders (datasets, training outputs, etc.)
+Automatic Number Plate Recognition (ANPR) _ Vehicle Number Plate Recognition (1).mp4/
+craft_output/
+runs/
+test/
+train/
+uk_plate_dataset/
+validation/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+venv/
